@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+  }
+  body {
+    background-color: #fafafa;
+    color: #111827;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-white border border-gray-200 rounded-xl shadow-sm;
+  }
+  .panel-hover {
+    @apply hover:border-gray-300 hover:shadow-md transition-all duration-300;
+  }
+  .input-focus:focus {
+    @apply ring-2 ring-indigo-500/20 border-indigo-500 outline-none;
+  }
+  .btn-action {
+    @apply bg-indigo-600 hover:bg-indigo-700 text-white font-medium px-5 py-2.5 rounded-lg transition-all duration-200 active:scale-[0.98];
+  }
+  .status-pill {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  .subtle-text {
+    @apply text-gray-500;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
